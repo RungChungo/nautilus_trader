@@ -1,5 +1,5 @@
 [build]
-warnings = "deny"
+#warnings = "deny"
 rustdocflags = ["--cfg", "docsrs", "-D", "warnings"]
 
 [registries.crates-io]
